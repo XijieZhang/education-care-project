@@ -4,7 +4,7 @@ Exploratory data analysis and spatial visualization of Australian early childhoo
 
 ## What’s inside
 
-- `child_edu_project_code.ipynb` — main analysis notebook (EDA, cleaning, visuals, and a spatial choropleth map)
+- [`child_edu_project_code.ipynb`](/child_edu_project_code.ipynb/) — main analysis notebook (EDA, cleaning, visuals, and a spatial choropleth map)
 - `edu_dataset.csv` — base dataset of services used in the analysis
 - `MB_2021_AUST.xlsx`, `POA_2021_AUST.xlsx`, `UCL_SOSR_SOS_2021_AUST.xlsx` — ABS lookup tables used to link areas
 - `POA_2021_AUST_GDA2020_SHP/` — ABS 2021 Postcode (POA) shapefile (GDA2020) used for the map
